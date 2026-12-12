@@ -1,0 +1,17 @@
+{
+  "name": "WaterBlocks.Puzzle",
+  "rootNamespace": "WaterBlocks.Puzzle",
+  "references": [
+    "WaterBlocks.Board",
+    "WaterBlocks.Blocks"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

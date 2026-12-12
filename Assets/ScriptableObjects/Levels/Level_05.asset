@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8393f69b3167bb8419dd2804c521c889, type: 3}
+  m_Name: Level_05
+  m_EditorClassIdentifier: 
+  levelId: 5
+  levelTitle: Level 5
+  tutorialText: 
+  boardWidth: 6
+  boardHeight: 8
+  cellSize: 1
+  blocks:
+  - id: 1
+    gridOrigin: {x: 0, y: 6}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 1
+    blockColor: {r: 0.48, g: 0.86, b: 0.18, a: 1.0}
+    initialWaterAmount: 0
+    maxWaterCapacity: 4
+    allowedMovementAxis: 2
+  - id: 2
+    gridOrigin: {x: 0, y: 4}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 0
+    blockColor: {r: 0.96, g: 0.42, b: 0.62, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 3
+  - id: 3
+    gridOrigin: {x: 0, y: 2}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 0
+    blockColor: {r: 0.48, g: 0.86, b: 0.18, a: 1.0}
+    initialWaterAmount: 2
+    maxWaterCapacity: 2
+    allowedMovementAxis: 3
+  - id: 4
+    gridOrigin: {x: 0, y: 0}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 1
+    blockColor: {r: 0.96, g: 0.42, b: 0.62, a: 1.0}
+    initialWaterAmount: 0
+    maxWaterCapacity: 2
+    allowedMovementAxis: 3
+  - id: 5
+    gridOrigin: {x: 2, y: 6}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    tankType: 0
+    blockColor: {r: 0.96, g: 0.48, b: 0.14, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 2
+  - id: 6
+    gridOrigin: {x: 3, y: 6}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    tankType: 0
+    blockColor: {r: 0.96, g: 0.48, b: 0.14, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 2
+  - id: 7
+    gridOrigin: {x: 2, y: 4}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    tankType: 0
+    blockColor: {r: 0.48, g: 0.86, b: 0.18, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 1
+  - id: 8
+    gridOrigin: {x: 3, y: 4}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: 1}
+    tankType: 0
+    blockColor: {r: 0.48, g: 0.86, b: 0.18, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 1
+  - id: 9
+    gridOrigin: {x: 4, y: 4}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 1
+    blockColor: {r: 0.96, g: 0.48, b: 0.14, a: 1.0}
+    initialWaterAmount: 0
+    maxWaterCapacity: 4
+    allowedMovementAxis: 1
+  - id: 10
+    gridOrigin: {x: 4, y: 2}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 0
+    blockColor: {r: 0.96, g: 0.42, b: 0.62, a: 1.0}
+    initialWaterAmount: 1
+    maxWaterCapacity: 1
+    allowedMovementAxis: 3
+  - id: 11
+    gridOrigin: {x: 4, y: 0}
+    cellOffsets:
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+    tankType: 0
+    blockColor: {r: 0.96, g: 0.48, b: 0.14, a: 1.0}
+    initialWaterAmount: 2
+    maxWaterCapacity: 2
+    allowedMovementAxis: 2

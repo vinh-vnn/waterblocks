@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1848614334063058197
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3828358301594607553}
+  - component: {fileID: 6499715494623932456}
+  m_Layer: 0
+  m_Name: water
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3828358301594607553
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1848614334063058197}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5459232454288976426}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6499715494623932456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1848614334063058197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3314bf1e0cc4c248a4daa2b36e6a5ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaterBlocks.Blocks::WaterBlocks.Blocks.WaterView
+  fillRenderer: {fileID: 0}
+  fillTransform: {fileID: 0}
+  waterSprite: {fileID: 21300000, guid: 1330c3561b5bc0e4b9e9c625bee00c0b, type: 3}
+  sharedWaterColor: {r: 0.24, g: 0.78, b: 1, a: 0.62}
+  fullHeight: 0.8
+  hideWhenEmpty: 1
+--- !u!1 &7823048992221429742
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5459232454288976426}
+  - component: {fileID: 6103710510295815081}
+  m_Layer: 0
+  m_Name: BlockViewPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5459232454288976426
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7823048992221429742}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3828358301594607553}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6103710510295815081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7823048992221429742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3078c1bc5516cf4691b28c31f10da97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: WaterBlocks.Blocks::WaterBlocks.Blocks.BlockView
+  storageCellSprite: {fileID: 21300000, guid: 07dcdf8b9612fa94bac0ee879fa66a9d, type: 3}
+  receiverCellSprite: {fileID: 21300000, guid: 700f8b820993ea8418c60da609971814, type: 3}
+  selectionOutlineSprite: {fileID: 21300000, guid: 9a2185f6f003ae44d83c2352ac4fba79, type: 3}
+  waterFillSprite: {fileID: 21300000, guid: 1330c3561b5bc0e4b9e9c625bee00c0b, type: 3}
+  cellVisualScale: 0.92
+  selectionOutlineThickness: 0.1
+  sortingOrder: 1
+  renderShadows: 1
+  shadowColor: {r: 0.03, g: 0.05, b: 0.14, a: 0.45}
+  shadowOffset: {x: 0.04, y: -0.06}
+  horizontalArrowSprite: {fileID: 21300000, guid: 7d0d5e471b0b38543b7e4e192d11ff6b, type: 3}
+  verticalArrowSprite: {fileID: 21300000, guid: 05e39c1bef0511d4b87ea696173c4b6b, type: 3}
+  arrowScale: 0.58
+  moveDuration: 0.08
+  selectedScale: 1.04
+  selectionTintMultiplier: {r: 1.18, g: 1.18, b: 1.18, a: 1}

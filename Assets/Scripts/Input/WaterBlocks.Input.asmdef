@@ -1,0 +1,19 @@
+{
+  "name": "WaterBlocks.Input",
+  "rootNamespace": "WaterBlocks.Input",
+  "references": [
+    "Unity.InputSystem",
+    "WaterBlocks.Board",
+    "WaterBlocks.Blocks",
+    "WaterBlocks.Puzzle"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

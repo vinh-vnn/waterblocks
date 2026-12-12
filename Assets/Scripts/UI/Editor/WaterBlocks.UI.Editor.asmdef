@@ -1,0 +1,25 @@
+{
+  "name": "WaterBlocks.UI.Editor",
+  "rootNamespace": "WaterBlocks.UI.Editor",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "WaterBlocks.Board",
+    "WaterBlocks.Blocks",
+    "WaterBlocks.Game",
+    "WaterBlocks.Input",
+    "WaterBlocks.Puzzle",
+    "WaterBlocks.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

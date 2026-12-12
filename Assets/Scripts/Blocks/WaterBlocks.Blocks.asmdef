@@ -1,0 +1,16 @@
+{
+  "name": "WaterBlocks.Blocks",
+  "rootNamespace": "WaterBlocks.Blocks",
+  "references": [
+    "WaterBlocks.Board"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
