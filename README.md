@@ -1,6 +1,7 @@
 # Water Blocks
 
 Water Blocks là game giải đố 2D trên bàn lưới. Người chơi kéo các khối bể để nối bể chứa nước với bể nhận cùng màu. Khi hai bể chạm cạnh hợp lệ, nước chuyển tự động; mục tiêu là làm đầy tất cả bể nhận trong màn.
+Video demo:  https://www.google.com/url?q=https://youtu.be/AQZ0YE3RSj4&source=gmail&ust=1797134983916000&sa=E
 
 ## Thông tin dự án
 
